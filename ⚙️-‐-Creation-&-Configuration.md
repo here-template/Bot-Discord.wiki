@@ -1,4 +1,4 @@
-# 📚 Creation:
+# 📚 Creation
 To configure your bot discord, go to https://discord.com/developers/applications and create your application [video](https://youtu.be/zrNloK9b1ro?t=33)
 
 # ⚙️ Configuration
