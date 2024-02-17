@@ -1,1 +1,1 @@
-Welcome to the bot_discordv14 wiki!
+Welcome to the bot wiki! Here you'll find all the steps you need to take to set up your bot.
